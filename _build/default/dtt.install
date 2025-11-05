@@ -1,0 +1,8 @@
+lib: [
+  "_build/install/default/lib/dtt/META"
+  "_build/install/default/lib/dtt/dune-package"
+  "_build/install/default/lib/dtt/opam"
+]
+bin: [
+  "_build/install/default/bin/dtt"
+]
